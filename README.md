@@ -17,9 +17,6 @@ NoteTex Converter is an application to convert handwritten PDF notes into digita
 
 1. **Python 3.8+**  
 2. **LaTeX Distribution (optional)**: required only to compile `.tex` to PDF.
-   - Windows: [MiKTeX](https://miktex.org/download)  
-   - macOS: [MacTeX](https://www.tug.org/mactex/)  
-   - Linux: `sudo apt-get install texlive-full`  
    - Overleaf (recommended): [https://www.overleaf.com](https://www.overleaf.com)
 
 
@@ -29,7 +26,7 @@ NoteTex Converter is an application to convert handwritten PDF notes into digita
 
 1. Clone the repository:
    ```
-   git clone https://github.com/yourusername/notetex-converter.git
+   git clone https://github.com/Zero9667/notetex-converter.git
    cd notetex-converter
    ```
 2. Install dependencies:
@@ -46,7 +43,7 @@ NoteTex Converter is an application to convert handwritten PDF notes into digita
 To use the application, you must generate an API Key from Mistral AI:
 
 1. Create an account on the **Mistral AI Console**  
-2. Set up billing or use available trial credits  
+2. Set up billing or use available trial credits  (you can also use the free api provided by Mistral)
 3. Generate a new key in the **API Keys** section  
 4. Paste the key in the app's **Settings** panel; it will be stored securely locally  
 
@@ -91,8 +88,9 @@ output/
 
 - **ModuleNotFoundError**: ensure your virtual environment (venv) is activated before running the script.  
 - **pdflatex not found**: occurs if a local LaTeX distribution is missing. `.tex` files can still be used in online editors like Overleaf.  
-- **API Errors**: verify your API key and available credits in the Mistral console.
+- **API Errors**: verify your API key and available credits in the Mistral console. 
 
 ## License
 
 MIT License. See the LICENSE file for details.
+
